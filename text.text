@@ -1,0 +1,125 @@
+TASK 3 — Short HTML/CSS questions (8 marks)
+Answer briefly (one or two lines each).
+Why use semantic HTML? (2)
+How do display: block and display: inline-block differ? (2)
+What's the difference between margin and padding ? (2)
+How do you make an image responsive in CSS? (2)
+
+
+
+semantic HTML? 
+the semantic html can used to make a good SCO of the web page in which our browser can easily understand what is this website contant is  allows or provide to me and what how user can need is this contant 
+if we want to use the semantic html that to make a good and easy to readable and mantenace of the web page , rather than simply defining their presentation.
+semantic html tage are as follow 
+
+<header>
+<nav>
+<asibar>
+<artical>
+<section>
+<footer> 
+using this we want to make a good and easy to readable of the web page
+
+--------------
+The display: inline-block property combines the features of both inline and block elements.
+An element with display: inline-block will appear on the same line as other inline or inline-block elements.
+The following example shows the different behavior of display: inline, display: inline-block and display: block:
+
+
+ display: block;
+When an element is set to display: block; it exhibits the following characteristics:
+Starts on a New Line:
+width of blocjk elements is 100%
+
+
+-----------------------------
+
+
+What's the difference between margin and padding ?
+
+margin is a elements / tage  of  outside   side gap 
+
+
+padding is a elements / tage  of  inside   side gap 
+
+----------------------------------------
+How do you make an image responsive in CSS?
+
+most of case i want ot this css code of responsev the images 
+
+style="max-width:100%;height:50%;display:block;margin:auto;
+
+ ----------------------------------
+
+-------------------------------------
+TASK 4 — Logic / pseudocode (12 marks)
+Write simple pseudocode (no heavy DOM work).
+Given an array of numbers, describe logic to remove duplicates while preserving order. (4)
+Describe a basic validation logic: check that name , email , and message are not empty and
+email contains @ . (4)
+Given an array of product names, describe logic to collect names that include a typed keyword. (4)
+
+-------------------------------------------
+Given an array of numbers, describe logic to remove duplicates while preserving order.
+
+we want to add fillter method on array 
+get the all values on array and check the values than 
+
+
+const updatarray = array.filter((curVal) => curVal !== value);
+ 
+
+---------------------------------
+Describe a basic validation logic: check that name , email , and message are not empty and
+email contains @ .
+
+
+name and email vaildation 
+
+name validation in which have only letter 
+and 
+
+email in include @ .
+
+in frist fall we want  ot select the textfilde and than target the values  
+
+in which check the condtion any symble and number in not all 
+
+const validationname = textfield.target.value;
+
+// Handle invalid name
+if(/^[]+$/123456890!@#$%^*&^%$.test(validationname)) {  
+alart("this name is not allowed")
+
+}
+
+// Handle invalid email
+
+if(!validationname.includes('@') && !validationname.includes('.')) {
+  alart("this email is not allowed")
+}
+
+in html atributes type:email 
+that is check the email vaildation on html 
+
+
+in html atributes type:text 
+that is check the text string data add vaildation on html 
+
+--------------------------------
+Given an array of product names, describe logic to collect names that include a typed keyword.
+
+
+we have array in which we wanto add values using addmethod 
+
+like 
+
+const product=['product1','product2','product3','product4','product5']
+
+//if you want to get the values on values 
+product.add('productname')
+
+
+--------------------------------------------------------
+
+
